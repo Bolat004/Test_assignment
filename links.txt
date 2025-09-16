@@ -1,0 +1,5 @@
+SQL: https://github.com/Bolat004/SQL_project
+Power BI: https://github.com/Bolat004/PowerBI_project
+Excel: https://github.com/Bolat004/Excel_project
+Python: https://github.com/Bolat004/Python_project
+Тестовое задание: https://github.com/Bolat004/Test_assignment
